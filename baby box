@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Бебешки Кутии</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+}
+
+header {
+    background-color: #ffd6e0;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.packages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e91e63;
+}
+
+button {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #c2185b;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+    margin-top: 30px;
+}
+
+.contact {
+    text-align: center;
+    margin-top: 40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Бебешки Подаръчни Кутии</h1>
+    <p>Перфектният подарък за новородено</p>
+</header>
+
+<div class="container">
+
+    <h2 style="text-align:center;">Нашите Пакети</h2>
+
+    <div class="packages">
+
+        <div class="box">
+            <h3>BASIC</h3>
+            <p class="price">25 €</p>
+            <p>Малък и стилен подарък</p>
+            <ul>
+                <li>Бебешки аксесоари</li>
+                <li>Малка играчка</li>
+                <li>Картичка</li>
+            </ul>
+            <button onclick="order('Basic')">Поръчай</button>
+        </div>
+
+        <div class="box">
+            <h3>STANDARD</h3>
+            <p class="price">50 €</p>
+            <p>Най-популярният избор</p>
+            <ul>
+                <li>Текстил за бебе</li>
+                <li>Козметика</li>
+                <li>Играчка</li>
+                <li>Персонално послание</li>
+            </ul>
+            <button onclick="order('Standard')">Поръчай</button>
+        </div>
+
+        <div class="box">
+            <h3>LUX</h3>
+            <p class="price">70 €</p>
+            <p>Премиум подаръчна кутия</p>
+            <ul>
+                <li>Луксозни продукти</li>
+                <li>Дизайнерска играчка</li>
+                <li>Качествена козметика</li>
+                <li>Персонализиране</li>
+            </ul>
+            <button onclick="order('Lux')">Поръчай</button>
+        </div>
+
+    </div>
+
+    <div class="contact">
+        <h2>Контакти</h2>
+        <p>Email: info@babygifts.com</p>
+        <p>Телефон: +359 000 000 000</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2025 Бебешки Кутии – Всички права запазени</p>
+</footer>
+
+<script>
+function order(type) {
+    alert("Избрахте пакет: " + type + 
+    ". Моля свържете се с нас за поръчка!");
+}
+</script>
+
+</body>
+</html>
